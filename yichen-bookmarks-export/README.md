@@ -8,7 +8,7 @@ A read-only Skill for exporting the user's explicitly authorized Xiaohongshu fav
 - Scrolls to a stable bottom, extracts strict content IDs, deduplicates, and reports accessible counts.
 - Optionally uses a separately installed Field Theory `ft` build marked `graphql-only` for X bookmark sync and local-index export.
 - Validates blanks, duplicates, malformed rows, and small accessibility samples without printing private URLs.
-- Produces a privacy-safe handoff to `yichen-content-archive`; it never starts media download automatically.
+- Produces a privacy-safe handoff. In a separate request, pass the Xiaohongshu or X file to [Yichen Research](https://github.com/mcncarl/yichen-research-skill) with `save --input-file`, or the Douyin file to `yichen-content-archive`. It never starts a download automatically.
 
 ## Safety
 
@@ -20,7 +20,7 @@ The X route calls [afar1/fieldtheory-cli](https://github.com/afar1/fieldtheory-c
 
 ## Installation
 
-Install the Web Research family together, or copy this directory into a Skill path supported by your host:
+Copy this directory into a Skill path supported by your host:
 
 - `~/.agents/skills/yichen-bookmarks-export/`
 - `~/.claude/skills/yichen-bookmarks-export/`
@@ -34,5 +34,4 @@ From the repository root:
 
 ```bash
 python3 yichen-bookmarks-export/tests/test_skill_contract.py
-python3 yichen-web-research/scripts/validate_family.py
 ```

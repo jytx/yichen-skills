@@ -18,7 +18,7 @@ from typing import Any
 API_URL = "https://api.fxtwitter.com/2/search"
 BACKEND = "fxtwitter-public"
 MAX_RESPONSE_BYTES = 8 * 1024 * 1024
-USER_AGENT = "yichen-unified-search/1.0 (+local read-only public search)"
+USER_AGENT = "yichen-grok-consult/1.0 (+local read-only public search)"
 
 
 class SearchError(RuntimeError):
